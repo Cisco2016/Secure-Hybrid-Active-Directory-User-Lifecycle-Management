@@ -1,0 +1,6 @@
+﻿"FirstName","LastName","Department","JobTitle","Manager"
+"John","Smith","IT","Junior Systems Administrator",""
+"Sarah","Johnson","Finance","Senior Accountant",""
+"Michael","Banda","HR","HR Assistant",""
+"Lisa","Phiri","IT","Helpdesk Support","jsmith"
+"David","Mwale","Finance","Finance Officer","sjohnson"
